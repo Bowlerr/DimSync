@@ -3,7 +3,7 @@
 All notable changes to DimSync are recorded here. Versions follow
 [Semantic Versioning](https://semver.org).
 
-## [1.0.0] - Unreleased
+## [1.0.0] - 2026-12-17
 
 First public release.
 
