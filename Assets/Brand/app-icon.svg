@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024" role="img" aria-label="DimSync">
+<title>DimSync</title>
+<defs>
+  <linearGradient id="dusk" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#FFB547"/>
+    <stop offset=".12" stop-color="#F2A45B"/>
+    <stop offset=".32" stop-color="#B87579"/>
+    <stop offset=".55" stop-color="#725785"/>
+    <stop offset=".8" stop-color="#424182"/>
+    <stop offset="1" stop-color="#2B2F77"/>
+  </linearGradient>
+  <linearGradient id="rim" x1="0" x2="0" y1="0" y2="1">
+    <stop stop-color="#FFF4C0" stop-opacity=".87"/>
+    <stop offset=".09" stop-color="#FFE2B0" stop-opacity=".44"/>
+    <stop offset=".26" stop-color="#FFFFFF" stop-opacity=".12"/>
+    <stop offset=".6" stop-color="#FFFFFF" stop-opacity=".07"/>
+    <stop offset=".92" stop-color="#A1AFFF" stop-opacity=".15"/>
+    <stop offset="1" stop-color="#889FFF" stop-opacity=".23"/>
+  </linearGradient>
+  <clipPath id="icon-boundary"><path d="M340 0H684C804 0 871 0 924 30C953 46 978 71 994 100C1024 153 1024 220 1024 340V684C1024 804 1024 871 994 924C978 953 953 978 924 994C871 1024 804 1024 684 1024H340C220 1024 153 1024 100 994C71 978 46 953 30 924C0 871 0 804 0 684V340C0 220 0 153 30 100C46 71 71 46 100 30C153 0 220 0 340 0Z"/></clipPath>
+</defs>
+<path fill="url(#dusk)" d="M340 0H684C804 0 871 0 924 30C953 46 978 71 994 100C1024 153 1024 220 1024 340V684C1024 804 1024 871 994 924C978 953 953 978 924 994C871 1024 804 1024 684 1024H340C220 1024 153 1024 100 994C71 978 46 953 30 924C0 871 0 804 0 684V340C0 220 0 153 30 100C46 71 71 46 100 30C153 0 220 0 340 0Z"/>
+<g clip-path="url(#icon-boundary)" fill="none">
+  <path stroke-width="44" stroke="url(#rim)" opacity=".20" d="M340 0H684C804 0 871 0 924 30C953 46 978 71 994 100C1024 153 1024 220 1024 340V684C1024 804 1024 871 994 924C978 953 953 978 924 994C871 1024 804 1024 684 1024H340C220 1024 153 1024 100 994C71 978 46 953 30 924C0 871 0 804 0 684V340C0 220 0 153 30 100C46 71 71 46 100 30C153 0 220 0 340 0Z"/>
+  <path stroke-width="21" stroke="url(#rim)" d="M340 0H684C804 0 871 0 924 30C953 46 978 71 994 100C1024 153 1024 220 1024 340V684C1024 804 1024 871 994 924C978 953 953 978 924 994C871 1024 804 1024 684 1024H340C220 1024 153 1024 100 994C71 978 46 953 30 924C0 871 0 804 0 684V340C0 220 0 153 30 100C46 71 71 46 100 30C153 0 220 0 340 0Z"/>
+  <path stroke-width="4" stroke="#FFFFFF" stroke-opacity=".17" d="M340 0H684C804 0 871 0 924 30C953 46 978 71 994 100C1024 153 1024 220 1024 340V684C1024 804 1024 871 994 924C978 953 953 978 924 994C871 1024 804 1024 684 1024H340C220 1024 153 1024 100 994C71 978 46 953 30 924C0 871 0 804 0 684V340C0 220 0 153 30 100C46 71 71 46 100 30C153 0 220 0 340 0Z"/>
+</g>
+<g  transform="translate(208 181) scale(38)">
+<g fill="#FFFFFF">
+<rect x="7.25" width="1.5" y="0" height="3.25" rx=".75" transform="rotate(-43 8 8.5)"/>
+<rect x="7.25" width="1.5" y="0" height="3.25" rx=".75" transform="rotate(0 8 8.5)"/>
+<rect x="7.25" width="1.5" y="0" height="3.25" rx=".75" transform="rotate(43 8 8.5)"/>
+</g>
+<path fill="#FFFFFF" fill-rule="evenodd" d="M3.527864 8A4.5 4.5 0 0 1 12.472136 8Z M3.35 9H12.65A1.85 1.85 0 0 1 14.405064 10.264979L15.505064 13.564979A1.85 1.85 0 0 1 13.75 16H2.25A1.85 1.85 0 0 1 .494936 13.564979L1.594936 10.264979A1.85 1.85 0 0 1 3.35 9Z M3.902 10.5H12.098A.9 .9 0 0 1 12.951815 11.115395L13.451815 12.615395A.9 .9 0 0 1 12.598 13.8H3.402A.9 .9 0 0 1 2.548185 12.615395L3.048185 11.115395A.9 .9 0 0 1 3.902 10.5Z"/>
+</g>
+</svg>

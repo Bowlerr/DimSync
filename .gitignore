@@ -1,0 +1,23 @@
+# Build output
+build/
+.build/
+DerivedData/
+*.dmg
+*.dmg.sha256
+
+# Xcode and SwiftPM per-user state
+xcuserdata/
+*.xcuserstate
+.swiftpm/
+
+# macOS
+.DS_Store
+
+# Credentials never belong in this repository
+.env
+.env.*
+*.p12
+*.cer
+*.p8
+*.mobileprovision
+*.provisionprofile

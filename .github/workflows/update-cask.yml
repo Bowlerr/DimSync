@@ -1,0 +1,37 @@
+name: Update Homebrew cask
+
+# Points the cask in the tap at a release once it has been published.
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: read
+
+jobs:
+  update-cask:
+    runs-on: ubuntu-latest
+    env:
+      TAP_TOKEN: ${{ secrets.HOMEBREW_TAP_TOKEN }}
+      TAP_REPOSITORY: ${{ github.repository_owner }}/homebrew-tap
+      TAG: ${{ github.event.release.tag_name }}
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - name: Explain how to do it by hand
+        if: env.TAP_TOKEN == ''
+        run: echo "::warning::HOMEBREW_TAP_TOKEN is not set. Update Casks/dimsync.rb in $TAP_REPOSITORY by hand; see docs/RELEASING.md."
+
+      - name: Update cask
+        if: env.TAP_TOKEN != ''
+        run: |
+          version="${TAG#v}"
+          sha=$(gh release download "$TAG" --repo "$GITHUB_REPOSITORY" \
+            --pattern "DimSync-$version.dmg.sha256" --output - | cut -d' ' -f1)
+          git clone "https://x-access-token:${TAP_TOKEN}@github.com/${TAP_REPOSITORY}.git" tap
+          cd tap
+          sed -i -E "s/^  version \".*\"/  version \"$version\"/; s/^  sha256 \".*\"/  sha256 \"$sha\"/" Casks/dimsync.rb
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "dimsync $version"
+          git push

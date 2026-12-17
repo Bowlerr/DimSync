@@ -1,0 +1,38 @@
+name: Bug or compatibility report
+description: Something isn't working, or you tried DimSync on a Mac it hasn't been tested on.
+body:
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model
+      description: Apple menu › About This Mac.
+      placeholder: MacBook Air 13-inch (M3, 2024)
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "27.2"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: DimSync version
+      description: DimSync menu › About DimSync.
+    validations:
+      required: true
+  - type: input
+    id: status
+    attributes:
+      label: Status line in the DimSync menu
+      description: The first line of the menu, and the line under it if there is one.
+      placeholder: Linked to display brightness
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened, and what did you expect?
+      description: If it simply works on your Mac, say so. That is useful too.
+    validations:
+      required: true
