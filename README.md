@@ -5,20 +5,23 @@
   </picture>
 </p>
 
+<h1 align="center">Sync your keyboard backlight with your screen</h1>
+
 <p align="center">
-  A macOS menu-bar utility that turns your MacBook's keyboard light off when you turn the
-  screen off, and back on when the screen comes back.
+  DimSync is a free, open-source macOS menu bar app. It automatically turns off your
+  MacBook’s keyboard backlight when screen brightness reaches zero. Brighten the screen
+  and the keys fade back to their previous level.
+</p>
+
+<p align="center">
+  <a href="https://github.com/Bowlerr/DimSync/releases/latest">Download DimSync for Mac</a> ·
+  <a href="#homebrew">Install with Homebrew</a> ·
+  <a href="#requirements">macOS 26 or later</a>
 </p>
 
 <p align="center">
   <a href="https://github.com/Bowlerr/DimSync/actions/workflows/ci.yml"><img src="https://github.com/Bowlerr/DimSync/actions/workflows/ci.yml/badge.svg" alt="CI"></a>
 </p>
-
----
-
-Hold the brightness-down key until your MacBook's screen goes black and the keyboard stays
-lit. DimSync fixes that: screen to zero, keyboard light fades off. Screen back up, keyboard
-light returns to exactly where it was.
 
 ## Install
 
@@ -50,21 +53,31 @@ xattr -dr com.apple.quarantine /Applications/DimSync.app
 ```
 
 DimSync then appears in the menu bar. Tick **Launch at Login** in its menu if you want it
-to start with your Mac; it is off by default.
-
-## What it does
-
-- When the built-in display's brightness reaches **zero**, the keyboard backlight fades off.
-- When the display's brightness rises above zero, the keyboard backlight fades back to its
-  previous level.
-- While the display is at zero, the keyboard light is kept off, even if you press the
-  keyboard brightness keys.
-
-At any other display brightness DimSync does nothing, and macOS runs the keyboard light as
-it always has. Quitting or pausing DimSync hands the keyboard light straight back.
+to start with your Mac. This is off by default.
 
 The menu-bar icon is solid while DimSync is watching, faded while it is holding the
 keyboard light off or paused, and a warning triangle if your Mac isn't supported.
+
+## What it does
+
+### Why does my MacBook keyboard stay lit when the screen goes black?
+
+macOS lets you adjust screen brightness and keyboard brightness separately. If you turn
+the display all the way down to listen to music in the dark, the keys can stay lit.
+
+To try DimSync, make sure **Enabled** is ticked in its menu and the keyboard backlight
+is on.
+
+1. Hold down the key that lowers screen brightness until the display goes black. The
+   keyboard light fades out and stays off, even if you press a keyboard brightness key.
+2. Raise the screen brightness one step. The keyboard backlight returns to the level
+   it was at before the screen went dark.
+
+### Does keyboard brightness follow every change in screen brightness?
+
+No. If you dim the screen from 100% to 25%, macOS still controls the keyboard light.
+DimSync only takes over at zero. If you pause or quit DimSync while the screen is dark,
+it restores the previous keyboard brightness.
 
 ## Requirements
 
@@ -105,8 +118,6 @@ More detail is in [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md).
   ignored. With the lid closed, DimSync does nothing.
 - **In a bright room nothing visible happens.** macOS already keeps the keyboard light off
   in bright surroundings, so there is nothing for DimSync to turn off or restore.
-- **Only "screen fully off" counts.** The keyboard light does not track the screen
-  proportionally.
 
 ## Troubleshooting
 
